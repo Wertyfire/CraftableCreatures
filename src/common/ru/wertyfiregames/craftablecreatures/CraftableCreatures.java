@@ -34,7 +34,7 @@ import static ru.wertyfiregames.craftablecreatures.CraftableCreatures.*;
 
 @NetworkMod(clientSideRequired = true, serverSideRequired = true)
 @Mod(modid = modId, version = modVersion, name = name)
-public class CraftableCreatures {//TODO api version check
+public class CraftableCreatures {
 //    Version
     protected static final String modId = "craftable_creatures";
     protected static final String modVersion = "1.0.0";
