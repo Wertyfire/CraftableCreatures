@@ -52,7 +52,7 @@ public class CCConfig {
         soulElementID = getItemId("soulElement", 547);
         guideBookID = getItemId("guideBook", 548);
 
-        thanksForDownloadAchID = getIntId(Configuration.CATEGORY_GENERAL, "thanksForDownloadAch", 210); //TODO replace
+        thanksForDownloadAchID = getIntId(Configuration.CATEGORY_GENERAL, "thanksForDownloadAch", 210);
         bluestoneCollectorID = getIntId(Configuration.CATEGORY_GENERAL, "bluestoneCollectorAch", 211);
         templateManagerID = getIntId(Configuration.CATEGORY_GENERAL, "templateManagerAch", 212);
         mobSpawnerID = getIntId(Configuration.CATEGORY_GENERAL, "mobSpawnerAch", 213);
