@@ -1,0 +1,3 @@
+changed CC guidebook: now 1 soul is needed
+removed mob spawner crafting recipe
+removed ability to change mob in mob spawner
